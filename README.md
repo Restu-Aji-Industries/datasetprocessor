@@ -72,7 +72,7 @@ Notebook 11 membaca file sedikit demi sedikit sesuai `Ukuran_Bagian`. Jika file 
 
 ### Menambahkan kolom berdasarkan ID
 
-Notebook 12 mengambil semua kolom non-ID dari CSV kedua, atau hanya kolom yang Anda pilih, lalu menambahkannya ke CSV utama pada ID yang cocok. Atur dua nama file, nama kolom ID di masing-masing file, dan `Jenis_Gabung` di bagian pengaturan. Secara bawaan, kolom ID pada CSV penambah harus unik agar satu baris utama tidak berkembang menjadi beberapa baris.
+Notebook 12 mencocokkan nilai ID di kedua file; posisi atau urutan baris tidak berpengaruh. Isi satu `Kolom_ID` yang namanya sama di kedua CSV, lalu pilih kolom yang ingin diambil dari CSV 2 pada `Kolom_Yang_Ditambahkan` (atau biarkan `None` untuk mengambil semua kolom non-ID). CSV 2 harus memiliki satu baris per ID. Notebook melaporkan jumlah kecocokan, mempertahankan urutan dan jumlah baris utama pada join `left`, serta berhenti jika tidak ada ID yang cocok atau ID CSV 2 duplikat.
 
 ## Paket yang digunakan
 
